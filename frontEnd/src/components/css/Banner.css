@@ -1,0 +1,11 @@
+.img {
+    width: auto;
+    height: auto;
+    opacity: initial;
+    display: block;
+    margin: 0 auto;
+}
+
+.div-container {
+    background: linear-gradient(260deg, #74ABB9, #81bbc9);
+}
